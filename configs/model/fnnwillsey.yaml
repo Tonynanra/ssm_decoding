@@ -1,0 +1,4 @@
+_name_: fnnwillsey
+ConvSizeOut: 16
+hidden_size: 256
+dropout_probs: 0.5

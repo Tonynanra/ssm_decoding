@@ -1,0 +1,4 @@
+_name_: gru
+d_latent: 200
+dropout_probs: 0.5
+num_layers: 2

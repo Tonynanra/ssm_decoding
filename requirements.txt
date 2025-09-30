@@ -1,0 +1,14 @@
+hydra-core==1.3.*
+torch==2.2.*
+torch_summary==1.4.*
+torchvision==0.17.*
+nlb_tools
+numpy==1.*
+omegaconf==2.3.*
+pandas==1.3.*
+rich==13.9.*
+scikit_learn==1.5.*
+scipy==1.14.*
+tqdm==4.67.*
+matplotlib==3.9.*
+tensorboard==2.18.*

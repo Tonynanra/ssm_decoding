@@ -1,0 +1,44 @@
+== DataSet: Example Data and Code for "Real-Time Linear Prediction of Simultaneous and Independent Movements of Two Finger Groups Using an Intracortical Brain-Machine Interface" ==
+Authoremail: cchestek@umich.edu
+Creator: 
+Nason, Samuel R.
+Mender, Matthew J.
+Vaskov, Alex K.
+Willsey, Matthew S.
+Ganesh Kumar, N.
+Kung, Theodore A.
+Patil, Parag G.
+Chestek, Cynthia A.
+Data Set Url: route to 0g354f51t
+Date Published: 2021-08-11T13:55:15+00:00
+Depositor: samnason@umich.edu
+Description: This data is a subset of the data used to generate components of all figures in the manuscript and supplement in Nason et al., 2021, Neuron. The purpose of the study was to demonstrate the first-ever simultaneous brain-control of two independent groups of fingers in one hand with some analysis of cortical tuning to finger movements in nonhuman primates. This advises future brain-machine interfaces for the control of finger movements with humans. All of the data is contained in .mat files, which can be commonly opened by Matlab and the Python scipy library. The Matlab packages (and versions) used for the manuscript are: MATLAB (9.4), Signal Processing Toolbox (8.0), Statistics and Machine Learning Toolbox (11.3), and Curve Fitting Toolbox (3.5.7).
+Doi: doi:10.7302/jnkz-az17
+Fundedby: 
+Other Funding Agency
+National Science Foundation (NSF)
+National Institutes of Health (NIH)
+Fundedby Other: 
+Craig H. Neilsen Foundation
+MCubed
+A. Alfred Taubman Medical Research Institute
+Keyword: 
+Brain-machine interface
+Prosthesis
+Upper extremity
+Language: 
+English
+Matlab
+Python
+Methodology: This data and code set includes examples that can be used to generate all figures in the manuscript. There is data from two nonhuman primates performing a two degree-of-freedom finger task using a manipulandum or a brain-machine interface to control a virtual hand to hit targets presented for the fingers (see supplemental videos in the publication link). There is data from two styles of the task. 1) Center-out, which is most of the data, is when every other pair of targets was presented at a rest location (center) for the two fingers, and in between were a random pair of targets where at least one was not at rest (out). 2) Random is when the pairs of targets are randomly placed individually along the range of motion of the fingers, but not separated by more than 50% of the range of motion. Data for both types of the task include the spiking band power measurements (Nason et al., Nature BME, 2020) synchronized with measurements of finger flexion and target information.
+Read Me File Set: sn009z04j
+Referenced By: Nason, S.R., Mender, M.J., Vaskov, A.K., Willsey, M.S., Ganesh Kumar, N., Kung, T.A., Patil, P.G., and Chestek, C.A. (2021). Real-Time Linear Prediction of Simultaneous and Independent Movements of Two Finger Groups Using an Intracortical Brain-Machine Interface. Neuron (accepted).
+Rights License: http://creativecommons.org/licenses/by-nc/4.0/
+Subject Discipline: Engineering
+State: active
+Ticket: https://tools.lib.umich.edu/jira/browse/DBHELP-2934
+Title: Example Data and Code for "Real-Time Linear Prediction of Simultaneous and Independent Movements of Two Finger Groups Using an Intracortical Brain-Machine Interface"
+Total File Count: 3
+Total File Size: 1.59 GB
+Visibility: published
+Workflow State: deposited

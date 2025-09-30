@@ -1,0 +1,4 @@
+_name_: rnn
+num_layers: 2
+dropout_probs: 0.5
+d_latent: 350

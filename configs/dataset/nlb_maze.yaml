@@ -1,0 +1,6 @@
+_name_: nlb_maze
+smth_width: 50
+start_from: null
+delay: 80
+size: full
+seq_len: 160

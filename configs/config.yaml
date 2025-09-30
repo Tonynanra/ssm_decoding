@@ -1,0 +1,46 @@
+defaults:
+  - _self_
+  - model: thalamba_lrp
+  - dataset: nason
+  - scheduler: ${model}
+
+seed: random
+
+dataset: 
+  test_size: 0.3
+
+
+dataloader:
+  batch_size: 32
+  num_workers: 16
+
+
+loss:
+  _name_: mse
+
+optimizer:
+  _name_: adamw
+  weight_decay: 5e-1
+
+
+scheduler:
+  _name_: one_cycle
+  pct_start: 0.3
+  div_factor: 1e4
+  final_div_factor: 1e1
+
+trainer:
+  max_epochs: 50
+  check_every: 1000
+  max_grad_norm: 1e7
+  additional_epochs: null
+
+hydra:
+  run:
+    dir: ./outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}_dat:${dataset._name_}_mod:${model._name_}
+
+  job:
+    chdir: false
+
+resume_from: null
+

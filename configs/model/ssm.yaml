@@ -1,0 +1,7 @@
+_name_: ssm
+d_latent: 256
+d_state: 16
+num_blocks: 1
+dropout_probs: 0.5
+pre_norm: true
+post_norm: true
